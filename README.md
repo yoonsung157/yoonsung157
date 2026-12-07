@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=150&section=header" width="100%"/>
-
 <a href="https://github.com/yoonsung157">
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&pause=1200&color=7F5AF0&center=true&vCenter=true&width=600&lines=%EB%A7%90%EB%A1%9C+%EC%93%B0%EB%8A%94+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4+%F0%9F%8E%99%EF%B8%8F;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+TypeScript;%EB%8D%94+%EB%82%98%EC%9D%80+%EC%82%AC%EC%9A%A9%EC%9E%90+%EA%B2%BD%ED%97%98%EC%9D%84+%EA%B3%A0%EB%AF%BC%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
 </a>
@@ -11,13 +9,6 @@
 <img src="https://komarev.com/ghpvc/?username=yoonsung157&label=Profile%20views&color=7F5AF0&style=flat-square" />
 
 </div>
-
-## 🙋 About Me
-
-- 🎙️ **음성 인터페이스**에 관심이 많습니다 — 버튼 대신 말로 쓰는 서비스를 만들고 있어요
-- 🌱 Spring Boot 백엔드와 React 프론트엔드를 함께 다루는 **풀스택**을 목표로 공부 중입니다
-- 🤝 팀 프로젝트로 사회적 가치를 담은 서비스를 만들어 봤습니다
-- 🐣 기억에 남는 걸 만드는 게 좋아서, 책상 위 러버덕 데스크톱 앱도 직접 만들었어요
 
 ## 🛠 Tech Stack
 
@@ -54,9 +45,7 @@
 | 프로젝트 | 소개 | 스택 |
 |:---|:---|:---|
 | 🎰 **VoiceDeal** | 한국어 **음성 명령**으로 즐기는 가상 칩 카지노 웹. 16개 게임, 실시간 멀티 포커(WebSocket), 서버 정산 엔진, 관리자 페이지까지 직접 운영 중 | Spring Boot · React · TS · PostgreSQL |
-| 📅 **VoCal** | 말로 일정을 추가·조회·수정·삭제하는 **음성 일정관리 앱**. 서버 없이 휴대폰 안에서 해석·저장 | React Native(Expo) · TS |
 | 🤝 **[이음 옥션](https://github.com/yoonsung157/social-auction-platform)** | 취약계층이 만든 상품을 **온라인 경매**로 판매하는 사회적 가치 플랫폼 (4인 팀 프로젝트) | React · Spring Boot · MySQL · Redis · SSE |
-| 🦆 **Rubber Duck** | 책상 위에 띄워 두는 러버덕 데스크톱 앱 | Python |
 
 ## 📊 GitHub Stats
 

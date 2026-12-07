@@ -1,9 +1,3 @@
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=yoonsung157&label=Profile%20views&color=7F5AF0&style=flat-square" />
-
-</div>
-
 ## 🛠 Tech Stack
 
 <div align="center">

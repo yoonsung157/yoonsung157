@@ -47,8 +47,7 @@
 
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoonsung157&theme=tokyonight" />
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yoonsung157&theme=tokyonight" />
-
-<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=250" />
 
 </div>
 

@@ -33,7 +33,7 @@
 | 프로젝트 | 소개 | 스택 |
 |:---|:---|:---|
 | 🔎 **[프루프(Proof)](https://github.com/Tapple67/PROOF_back)** `진행 중` | **RAG 기반 취업 준비 지원 플랫폼**. 이력서·경험 문서에서 채용 공고 요건마다 근거 문장을 찾아 매칭하고 피드백·첨삭까지 (5인 팀 프로젝트, 회원·기업·운영 백엔드 담당) | Spring Boot · FastAPI · React · MySQL |
-| 🎰 **VoiceDeal** | 한국어 **음성 명령**으로 즐기는 가상 칩 카지노 웹. 16개 게임, 실시간 멀티 포커(WebSocket), 서버 정산 엔진, 관리자 페이지까지 직접 운영 중 | Spring Boot · React · TS · PostgreSQL |
+| 🎰 **[VoiceDeal](https://15-165-249-211.sslip.io/)** | 한국어 **음성 명령**으로 즐기는 가상 칩 카지노 웹. 16개 게임, 실시간 멀티 포커(WebSocket), 서버 정산 엔진, 관리자 페이지까지 직접 운영 중 | Spring Boot · React · TS · PostgreSQL |
 | 🤝 **[이음 옥션](https://github.com/yoonsung157/social-auction-platform)** | 취약계층이 만든 상품을 **온라인 경매**로 판매하는 사회적 가치 플랫폼 (4인 팀 프로젝트) | React · Spring Boot · MySQL · Redis · SSE |
 
 ## 📊 GitHub Stats

@@ -1,11 +1,5 @@
 <div align="center">
 
-<a href="https://github.com/yoonsung157">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&pause=1200&color=7F5AF0&center=true&vCenter=true&width=600&lines=%EB%A7%90%EB%A1%9C+%EC%93%B0%EB%8A%94+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4+%F0%9F%8E%99%EF%B8%8F;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+TypeScript;%EB%8D%94+%EB%82%98%EC%9D%80+%EC%82%AC%EC%9A%A9%EC%9E%90+%EA%B2%BD%ED%97%98%EC%9D%84+%EA%B3%A0%EB%AF%BC%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
-</a>
-
-<br/>
-
 <img src="https://komarev.com/ghpvc/?username=yoonsung157&label=Profile%20views&color=7F5AF0&style=flat-square" />
 
 </div>

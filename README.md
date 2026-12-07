@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=200&section=header&text=안녕하세요,%20윤성입니다%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00D4FF&height=150&section=header" width="100%"/>
 
 <a href="https://github.com/yoonsung157">
   <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&pause=1200&color=7F5AF0&center=true&vCenter=true&width=600&lines=%EB%A7%90%EB%A1%9C+%EC%93%B0%EB%8A%94+%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A5%BC+%EB%A7%8C%EB%93%AD%EB%8B%88%EB%8B%A4+%F0%9F%8E%99%EF%B8%8F;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+TypeScript;%EB%8D%94+%EB%82%98%EC%9D%80+%EC%82%AC%EC%9A%A9%EC%9E%90+%EA%B2%BD%ED%97%98%EC%9D%84+%EA%B3%A0%EB%AF%BC%ED%95%A9%EB%8B%88%EB%8B%A4" alt="Typing SVG" />
@@ -68,12 +68,6 @@
 <img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=tokyonight&hide_border=true" />
 
 </div>
-
-## 📚 Learning Log
-
-- [`python`](https://github.com/yoonsung157/python) — 파이썬 21일 학습 기록
-- [`react`](https://github.com/yoonsung157/react) — React 공부를 위한 공간
-- [`KDT`](https://github.com/yoonsung157/KDT) — KDT 과정 Java 실습
 
 <div align="center">
 

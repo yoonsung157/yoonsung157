@@ -4,7 +4,7 @@
 <rect x="155.7" y="23" width="51.6" height="20" rx="10" fill="none" stroke="#bf91f3"/>
 <text x="181.5" y="37" font-size="11" text-anchor="middle" fill="#bf91f3">진행 중</text>
 <text x="22" y="66" font-size="13" fill="#38bdae">RAG 기반 취업 준비 지원 플랫폼. 이력서·경험 문서에서 채용 공고 요건마다 근거 문장을 찾아 매칭하고 피드백·첨삭까지</text>
-<text x="22" y="88" font-size="12" fill="#a9b1d6">5인 팀 · 회원·기업·운영 백엔드 담당</text>
+<text x="22" y="88" font-size="12" fill="#a9b1d6">5인 팀 프로젝트</text>
 <rect x="22.0" y="96" width="82.9" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>
 <text x="63.4" y="110" font-size="11" text-anchor="middle" fill="#a9b1d6">Spring Boot</text>
 <rect x="110.9" y="96" width="61.1" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>

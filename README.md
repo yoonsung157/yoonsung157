@@ -42,17 +42,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoonsung157&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoonsung157&theme=github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoonsung157&theme=tokyonight" />
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoonsung157&theme=github_dark" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yoonsung157&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yoonsung157&theme=github" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yoonsung157&theme=tokyonight" />
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yoonsung157&theme=github_dark" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=github-dark-blue&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=250" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=github-light&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=250" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=tokyonight&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=250" />
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=yoonsung157&theme=github-dark-blue&hide_border=true&hide_current_streak=true&hide_longest_streak=true&card_width=250" />
 </picture>
 

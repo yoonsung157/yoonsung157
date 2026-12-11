@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="140" viewBox="0 0 830 140" font-family="'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', Ubuntu, sans-serif">
+<rect x="0.5" y="0.5" width="829" height="139" rx="6" fill="#1a1b27" stroke="#1a1b27"/>
+<text x="22" y="38" font-size="17" font-weight="700" fill="#70a5fd">VoiceDeal</text>
+<rect x="119.7" y="23" width="51.6" height="20" rx="10" fill="none" stroke="#bf91f3"/>
+<text x="145.5" y="37" font-size="11" text-anchor="middle" fill="#bf91f3">운영 중</text>
+<text x="22" y="66" font-size="13" fill="#38bdae">한국어 음성 명령으로 즐기는 가상 칩 카지노 웹. 16개 게임, 실시간 멀티 포커, 서버 정산 엔진, 관리자 페이지까지</text>
+<text x="22" y="88" font-size="12" fill="#a9b1d6">개인 프로젝트</text>
+<rect x="22.0" y="96" width="82.9" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>
+<text x="63.4" y="110" font-size="11" text-anchor="middle" fill="#a9b1d6">Spring Boot</text>
+<rect x="110.9" y="96" width="48.8" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>
+<text x="135.3" y="110" font-size="11" text-anchor="middle" fill="#a9b1d6">React</text>
+<rect x="165.7" y="96" width="79.6" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>
+<text x="205.5" y="110" font-size="11" text-anchor="middle" fill="#a9b1d6">TypeScript</text>
+<rect x="251.3" y="96" width="79.6" height="20" rx="10" fill="#24283b" stroke="#2f344d"/>
+<text x="291.1" y="110" font-size="11" text-anchor="middle" fill="#a9b1d6">PostgreSQL</text>
+</svg>

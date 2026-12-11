@@ -15,7 +15,7 @@
   <img width="100%" alt="프루프 (Proof)" src="assets/project-proof-dark.svg" />
 </picture>
 </a>
-<a href="https://15-165-249-211.sslip.io/">
+<a href="https://github.com/yoonsung157/VoiceDeal">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-voicedeal-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/project-voicedeal-light.svg" />
